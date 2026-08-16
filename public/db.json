@@ -1,0 +1,42 @@
+{
+  "students": [
+    { "id": "STU-104", "name": "Amara Chukwu", "grade": "10A", "role": "student", "attendancePct": 96, "lateCount": 1, "feeBalance": 0 },
+    { "id": "STU-118", "name": "Tobi Alade", "grade": "10A", "role": "student", "attendancePct": 78, "lateCount": 5, "feeBalance": 32000 },
+    { "id": "STU-127", "name": "Ifeoma Obi", "grade": "10B", "role": "student", "attendancePct": 88, "lateCount": 2, "feeBalance": 15000 },
+    { "id": "STU-133", "name": "David Eze", "grade": "10B", "role": "student", "attendancePct": 61, "lateCount": 8, "feeBalance": 93000 },
+    { "id": "STU-141", "name": "Blessing Nwosu", "grade": "10A", "role": "student", "attendancePct": 99, "lateCount": 0, "feeBalance": 0 },
+    { "id": "STU-152", "name": "Kelechi Okoro", "grade": "10C", "role": "student", "attendancePct": 84, "lateCount": 3, "feeBalance": 0 },
+    { "id": "STU-160", "name": "Zainab Bello", "grade": "10C", "role": "student", "attendancePct": 70, "lateCount": 6, "feeBalance": 42000 }
+  ],
+  "attendance": [
+    { "id": 1, "studentId": "STU-104", "date": "2026-08-14", "status": "present" },
+    { "id": 2, "studentId": "STU-118", "date": "2026-08-14", "status": "late" }
+  ],
+  "invoices": [
+    { "id": "INV-2201", "studentId": "STU-104", "label": "Term 2 Tuition", "amount": 85000, "status": "paid" },
+    { "id": "INV-2202", "studentId": "STU-118", "label": "Term 2 Tuition", "amount": 85000, "status": "partial" },
+    { "id": "INV-2214", "studentId": "STU-118", "label": "Lab Fee", "amount": 8000, "status": "unpaid" },
+    { "id": "INV-2203", "studentId": "STU-127", "label": "Term 2 Tuition", "amount": 85000, "status": "partial" },
+    { "id": "INV-2204", "studentId": "STU-133", "label": "Term 2 Tuition", "amount": 85000, "status": "unpaid" },
+    { "id": "INV-2215", "studentId": "STU-133", "label": "Excursion", "amount": 8000, "status": "unpaid" },
+    { "id": "INV-2205", "studentId": "STU-141", "label": "Term 2 Tuition", "amount": 85000, "status": "paid" },
+    { "id": "INV-2206", "studentId": "STU-152", "label": "Term 2 Tuition", "amount": 85000, "status": "paid" },
+    { "id": "INV-2207", "studentId": "STU-160", "label": "Term 2 Tuition", "amount": 85000, "status": "partial" }
+  ],
+  "timetable": [
+    { "id": 1, "day": "Mon", "start": "08:00", "end": "09:00", "subject": "Mathematics", "room": "Rm 4", "teacher": "Mr. Abiodun" },
+    { "id": 2, "day": "Mon", "start": "09:00", "end": "10:00", "subject": "Physics", "room": "Lab 1", "teacher": "Mrs. Femi" },
+    { "id": 3, "day": "Mon", "start": "09:30", "end": "10:30", "subject": "Chemistry", "room": "Lab 1", "teacher": "Mr. Osei" },
+    { "id": 4, "day": "Tue", "start": "08:00", "end": "09:00", "subject": "English", "room": "Rm 2", "teacher": "Ms. Grace" },
+    { "id": 5, "day": "Tue", "start": "10:00", "end": "11:00", "subject": "Biology", "room": "Lab 2", "teacher": "Mrs. Femi" },
+    { "id": 6, "day": "Wed", "start": "08:00", "end": "09:30", "subject": "Mathematics", "room": "Rm 4", "teacher": "Mr. Abiodun" },
+    { "id": 7, "day": "Wed", "start": "09:00", "end": "10:00", "subject": "Civic Ed", "room": "Rm 4", "teacher": "Mr. Danjuma" },
+    { "id": 8, "day": "Thu", "start": "11:00", "end": "12:00", "subject": "Geography", "room": "Rm 6", "teacher": "Mr. Danjuma" },
+    { "id": 9, "day": "Fri", "start": "08:00", "end": "09:00", "subject": "Physics", "room": "Lab 1", "teacher": "Mrs. Femi" }
+  ],
+  "notifications": [
+    { "id": 1, "text": "3 students crossed 20% absence this term", "read": false },
+    { "id": 2, "text": "Fee reconciliation due Friday", "read": false },
+    { "id": 3, "text": "Timetable conflict detected in Lab 1 (Mon)", "read": true }
+  ]
+}
